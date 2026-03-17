@@ -1,0 +1,7 @@
+{
+  "name": "portal_web",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

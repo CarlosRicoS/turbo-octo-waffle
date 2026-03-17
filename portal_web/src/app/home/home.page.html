@@ -1,0 +1,26 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Camera</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="camera-container">
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Capture a photo</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-button expand="block" (click)="openCamera()">
+          Open Camera
+        </ion-button>
+        <div class="preview" *ngIf="photoDataUrl; else emptyState">
+          <img [src]="photoDataUrl" alt="Captured photo" />
+        </div>
+        <ng-template #emptyState>
+          <p class="hint">No photo yet. Tap the button to take one.</p>
+        </ng-template>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>

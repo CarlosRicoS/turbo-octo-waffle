@@ -1,0 +1,27 @@
+.camera-container {
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px 48px;
+}
+
+ion-card {
+  width: min(520px, 100%);
+}
+
+.preview {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.preview img {
+  max-width: 100%;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.hint {
+  margin-top: 12px;
+  color: var(--ion-color-medium);
+  text-align: center;
+}
